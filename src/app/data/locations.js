@@ -4,12 +4,12 @@ export const location_data = [
         "name": "Phinney Ridge",
         "address": "225 N 70th St, Seattle, WA 98103",
         "desc": "Woodland Park Presbyterian",
-        "full_description": "This fridge is on the corner of Greenwood and 70th in the Phinney Ridge neighborhood. Look for the bus stop on Greenwood on the southwest corner; the fridge is right next to it. This is a full-sized fridge and a medium-sized pantry.",
+        "full_description": "This fridge is on the corner of Greenwood and 70th in the Phinney Ridge neighborhood. Look for the bus stop on Greenwood on the southwest corner; the fridge is right next to it. This is a full-sized fridge and a full-sized pantry.",
         "coord": {
             lat: 47.67947780936359,
             lng: -122.35579540104665
         },
-        "image": "/fridge-images/Phinney.jpg",
+        "image": "/fridge-images/Phinney 2.jpg",
         "closest_stops": [
             {
                 line: "5",
